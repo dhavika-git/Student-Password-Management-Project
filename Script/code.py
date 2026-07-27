@@ -5,9 +5,6 @@ Teacher:
 3. check result
 4. exit           '''
 
-
-
-
 import json
 
 
@@ -17,8 +14,6 @@ try:
        Student = json.load(file)
 except FileNotFoundError:
    Student = {}
-
-
 
 
 while True:
